@@ -1,17 +1,21 @@
-
 # SELMAH (Spectral Element MAgnetoHydrodynamics)
 
 SELMAH is a high-order spectral element code originally developed as part of a PhD project for simulating incompressible fluid flow and nonlinear magnetohydrodynamic (MHD) problems. It has been extended to other physics problems since then. It can handle complex geometries and solve problems on distributed architectures.
 
 ## Features
 
-- **2D and 3D Solvers**: 
+- **Solvers** 
   - Semi-implicit Continuous Galerkin Spectral Element solver for Incompressible Navier-Stokes equations
     - Conjugate heat transfer support
   - Explicit Discontinuous Galerkin Spectral Element solver for Euler-equations
-    - shock-capturing with artificial viscosity
   - Explicit Discontinuous Galerkin Spectral Element solver for Maxwell-equations
   - Explicit and semi-implicit Continuous and Discontinuous Galerkin Spectral Element solver for MHD flows
+
+- **Numerical Features**
+  - Shock-capturing by Artificial Viscosity
+  - Adpative Mesh Refinement
+    - h-type refinement   
+    - Non-conforming spectral elements, using p4est library
     
 - **Mesh Generation**: 
   - Supports geometry creation via GAMBIT and GMSH mesh generators
@@ -24,9 +28,10 @@ SELMAH is a high-order spectral element code originally developed as part of a P
 - **Parallel and Distributed Computing**: 
   - Parallelized using MPI and PETSc
   - Domain decomposition done by Metis
-  - 
-## Videos
 
+
+## Videos
+[![Watch the video](http://i3.ytimg.com/vi/kPs3lQ3-iHw/hqdefault.jpg)](https://www.youtube.com/watch?v=kPs3lQ3-iHw)
 
 [![Watch the video](http://i3.ytimg.com/vi/JB1vvxUFU9k/hqdefault.jpg)](https://www.youtube.com/watch?v=JB1vvxUFU9k)
 
@@ -48,19 +53,23 @@ SELMAH is a high-order spectral element code originally developed as part of a P
 
 [![Watch the video](http://i3.ytimg.com/vi/eACH6_-J-3g/hqdefault.jpg)](https://www.youtube.com/watch?v=eACH6_-J-3g)
 
+
 ## Publications and Presentations
 
-- Péter Kávrán, Gusztáv Mayer, Gábor Házi: *Hydrodynamics around a spacer of a VVER-440 Fuel Rod Bundle*, Proceedings of International Conference Nuclear Energy for New Europe, Portoroz, Slovenia, Sept. 6-9 2004.[pdf](http://www.iaea.org/inis/collection/NCLCollectionStore/_Public/37/086/37086800.pdf?r=1) 
+- **Péter Kávrán, Gusztáv Mayer, Gábor Házi**: *Hydrodynamics around a spacer of a VVER-440 Fuel Rod Bundle*, Proceedings of International Conference Nuclear Energy for New Europe, Portoroz, Slovenia, Sept. 6-9 2004.[pdf](http://www.iaea.org/inis/collection/NCLCollectionStore/_Public/37/086/37086800.pdf?r=1)
+  
+- **Gábor Házi, Péter Kávrán**: *On the cubic deviations in lattice Boltzmann methods*, Journal of Physics A: Math. Gen. 39 (2006), 3127-3136.
 
-- Gábor Házi, Péter Kávrán: *On the cubic deviations in lattice Boltzmann methods*, Journal of Physics A: Math. Gen. 39 (2006), 3127–3136.
+- **Péter Kávrán**: *Spectral Element Code Development for Incompressible Flow Simulations In the Subchannel of a Fuel Rod Bundle*, Proceedings of 16th AER Symposium (2006).[pdf](http://www.iaea.org/inis/collection/NCLCollectionStore/_Public/37/086/37086800.pdf?r=1)
 
-- Péter Kávrán: *Spectral Element Code Development for Incompressible Flow Simulations In the Subchannel of a Fuel Rod Bundle*, Proceedings of 16th AER Symposium (2006). [pdf](http://www.iaea.org/inis/collection/NCLCollectionStore/_Public/37/086/37086800.pdf?r=1)
+- **Péter Kávrán**: *Spectral Element Code Development for Magnetohydrodynamic Simulations*, 3rd Hungarian Plasma Physics and Fusion Technology Workshop, 20-21 April 2006.[ppt](https://docs.google.com/presentation/d/1jMfcwHBpwUTAbSxJ5_W55iYgJ4wLz3-Y/edit?usp=share_link&ouid=115990964241051061048&rtpof=true&sd=true)
 
-- Péter Kávrán: *Spectral Element Code Development for Magnetohydrodynamic Simulations*, 3rd Hungarian Plasma Physics and Fusion Technology Workshop, 20–21 April 2006. [ppt](https://docs.google.com/presentation/d/1jMfcwHBpwUTAbSxJ5_W55iYgJ4wLz3-Y/edit?usp=share_link&ouid=115990964241051061048&rtpof=true&sd=true)
-- Péter Kávrán: *Spectral Element Code Development for Incompressible Flow Simulations*, presentation at CIEMAT, Madrid, Spain, 8 Oct 2006.
+- **Péter Kávrán**: *Spectral Element Code Development for Incompressible Flow Simulations*, presentation at CIEMAT, Madrid, Spain, 8 Oct 2006.
 
-- Péter Kávrán: *Presentation at HLRS, Stuttgart*, 4 April 2007. [pdf](https://docs.google.com/presentation/d/1tlKASPawLIMt0xye7AHZ0JUkAMEfKpal/edit?usp=share_link&ouid=115990964241051061048&rtpof=true&sd=true)
-
+- **Péter Kávrán**: *Presentation at HLRS, Stuttgart*, 4 April 2007.[pdf](https://docs.google.com/presentation/d/1tlKASPawLIMt0xye7AHZ0JUkAMEfKpal/edit?usp=share_link&ouid=115990964241051061048&rtpof=true&sd=true)
+  
 ## Contact
 
-[personal page](https://www.linkedin.com/in/peter-kavran-07aab622)
+www.linkedin.com/in/peter-kavran-07aab622
+
+
