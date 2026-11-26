@@ -4,13 +4,18 @@ SELMAH is a high-order spectral element code originally developed as part of a P
 
 ## Features
 
-- **2D and 3D Solvers**: 
+- **Solvers** 
   - Semi-implicit Continuous Galerkin Spectral Element solver for Incompressible Navier-Stokes equations
     - Conjugate heat transfer support
   - Explicit Discontinuous Galerkin Spectral Element solver for Euler-equations
-    - shock-capturing with artificial viscosity
   - Explicit Discontinuous Galerkin Spectral Element solver for Maxwell-equations
   - Explicit and semi-implicit Continuous and Discontinuous Galerkin Spectral Element solver for MHD flows
+
+- **Numerical Features**
+  - Shock-capturing by Artificial Viscosity
+  - Adpative Mesh Refinement
+    - h-type refinement   
+    - Non-conforming spectral elements, using p4est library
     
 - **Mesh Generation**: 
   - Supports geometry creation via GAMBIT and GMSH mesh generators
@@ -26,6 +31,7 @@ SELMAH is a high-order spectral element code originally developed as part of a P
 
 
 ## Videos
+[![Watch the video](http://i3.ytimg.com/vi/kPs3lQ3-iHw/hqdefault.jpg)](https://www.youtube.com/watch?v=kPs3lQ3-iHw)
 
 [![Watch the video](http://i3.ytimg.com/vi/JB1vvxUFU9k/hqdefault.jpg)](https://www.youtube.com/watch?v=JB1vvxUFU9k)
 
