@@ -6,16 +6,16 @@ SELMAH is a high-order spectral element code originally developed as part of a P
 
 - **Solvers** 
   - Semi-implicit Continuous Galerkin Spectral Element solver for Incompressible Navier-Stokes equations
-    - Conjugate heat transfer support
+    - Conjugate Heat Transfer
   - Explicit Discontinuous Galerkin Spectral Element solver for Euler-equations
   - Explicit Discontinuous Galerkin Spectral Element solver for Maxwell-equations
   - Explicit and semi-implicit Continuous and Discontinuous Galerkin Spectral Element solver for MHD flows
 
 - **Numerical Features**
   - Shock-capturing by Artificial Viscosity
-  - Adpative Mesh Refinement
+  - Adpative Mesh Refinement, using p4est library
     - h-type refinement   
-    - Non-conforming spectral elements, using p4est library
+    - Non-conforming spectral elements
     
 - **Mesh Generation**: 
   - Supports geometry creation via GAMBIT and GMSH mesh generators
@@ -31,8 +31,9 @@ SELMAH is a high-order spectral element code originally developed as part of a P
 
 
 ## Videos
-[![Watch the video](http://i3.ytimg.com/vi/kPs3lQ3-iHw/hqdefault.jpg)](https://www.youtube.com/watch?v=kPs3lQ3-iHw)
 
+- **Incompressible solver**
+  
 [![Watch the video](http://i3.ytimg.com/vi/JB1vvxUFU9k/hqdefault.jpg)](https://www.youtube.com/watch?v=JB1vvxUFU9k)
 
 [![Watch the video](http://i3.ytimg.com/vi/GDnA4Z6fUNU/hqdefault.jpg)](https://youtu.be/GDnA4Z6fUNU)
@@ -41,17 +42,25 @@ SELMAH is a high-order spectral element code originally developed as part of a P
 
 [![Watch the video](http://i3.ytimg.com/vi/7VoCta2vElQ/hqdefault.jpg)](https://youtu.be/7VoCta2vElQ)
 
+- **Euler-solver**
+
+[![Watch the video](http://i3.ytimg.com/vi/kPs3lQ3-iHw/hqdefault.jpg)](https://www.youtube.com/watch?v=kPs3lQ3-iHw)
+  
 [![Watch the video](http://i3.ytimg.com/vi/eMqjIsb3VcA/hqdefault.jpg)](https://youtu.be/eMqjIsb3VcA)
 
 [![Watch the video](http://i3.ytimg.com/vi/SNN4Wb0S-3g/hqdefault.jpg)](https://youtu.be/SNN4Wb0S-3g)
 
-[![Watch the video](http://i3.ytimg.com/vi/_1OCx3eRYrE/hqdefault.jpg)](https://youtu.be/_1OCx3eRYrE)
+- **MHD-solver**
 
 [![Watch the video](http://i3.ytimg.com/vi/pRj0MMali0Y/hqdefault.jpg)](https://youtu.be/pRj0MMali0Y)
 
 [![Watch the video](http://i3.ytimg.com/vi/ug1HFOyjuIc/hqdefault.jpg)](https://youtu.be/ug1HFOyjuIc)
 
 [![Watch the video](http://i3.ytimg.com/vi/eACH6_-J-3g/hqdefault.jpg)](https://www.youtube.com/watch?v=eACH6_-J-3g)
+
+- **Maxwell-solver**
+
+[![Watch the video](http://i3.ytimg.com/vi/_1OCx3eRYrE/hqdefault.jpg)](https://youtu.be/_1OCx3eRYrE)
 
 
 ## Publications and Presentations
