@@ -5,11 +5,12 @@ SELMAH is a high-order spectral element code originally developed as part of a P
 ## Features
 
 - **Solvers** 
-  - Semi-implicit Continuous Galerkin Spectral Element solver for <a id="incompressible-ns"></a>**Incompressible Navier-Stokes equations**
+  - Semi-implicit Continuous Galerkin Spectral Element solver for **[Incompressible Navier-Stokes equations](#incompressible-ns)**
     - Conjugate Heat Transfer
-  - Explicit Discontinuous Galerkin Spectral Element solver for Euler-equations
-  - Explicit Discontinuous Galerkin Spectral Element solver for Maxwell-equations
-  - Explicit and semi-implicit Continuous and Discontinuous Galerkin Spectral Element solver for MHD flows
+  - Explicit Discontinuous Galerkin Spectral Element solver for **[Euler equations](#euler)**
+  - Explicit and semi-implicit Continuous and Discontinuous Galerkin Spectral Element solver for **[MHD flows](#mhd)**
+  - Explicit Discontinuous Galerkin Spectral Element solver for **[Maxwell-equations](#maxwell)**
+    
 
 - **Numerical Features**
   - Shock-capturing by Artificial Viscosity
@@ -32,7 +33,7 @@ SELMAH is a high-order spectral element code originally developed as part of a P
 
 ## Videos
 
-- **[Incompressible Navier-Stokes equations](#incompressible-ns)**
+- <a id="incompressible-ns"></a>**Incompressible Navier-Stokes** 
   
 [![Watch the video](http://i3.ytimg.com/vi/JB1vvxUFU9k/hqdefault.jpg)](https://www.youtube.com/watch?v=JB1vvxUFU9k)
 
@@ -42,7 +43,7 @@ SELMAH is a high-order spectral element code originally developed as part of a P
 
 [![Watch the video](http://i3.ytimg.com/vi/7VoCta2vElQ/hqdefault.jpg)](https://youtu.be/7VoCta2vElQ)
 
-- **Euler-solver**
+- <a id="euler"></a>**Euler-solver**
 
 [![Watch the video](http://i3.ytimg.com/vi/kPs3lQ3-iHw/hqdefault.jpg)](https://www.youtube.com/watch?v=kPs3lQ3-iHw)
 
@@ -50,7 +51,7 @@ SELMAH is a high-order spectral element code originally developed as part of a P
 
 [![Watch the video](http://i3.ytimg.com/vi/SNN4Wb0S-3g/hqdefault.jpg)](https://youtu.be/SNN4Wb0S-3g)
 
-- **MHD-solver**
+- <a id="mhd"></a>**MHD-solver**
 
 [![Watch the video](http://i3.ytimg.com/vi/pRj0MMali0Y/hqdefault.jpg)](https://youtu.be/pRj0MMali0Y)
 
@@ -58,7 +59,7 @@ SELMAH is a high-order spectral element code originally developed as part of a P
 
 [![Watch the video](http://i3.ytimg.com/vi/eACH6_-J-3g/hqdefault.jpg)](https://www.youtube.com/watch?v=eACH6_-J-3g)
 
-- **Maxwell-solver**
+- <a id="maxwell"></a>**Maxwell-solver**
 
 [![Watch the video](http://i3.ytimg.com/vi/_1OCx3eRYrE/hqdefault.jpg)](https://youtu.be/_1OCx3eRYrE)
 
