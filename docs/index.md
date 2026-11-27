@@ -45,8 +45,8 @@ SELMAH is a high-order spectral element code originally developed as part of a P
 - **Euler-solver**
 
 [![Watch the video](http://i3.ytimg.com/vi/kPs3lQ3-iHw/hqdefault.jpg)](https://www.youtube.com/watch?v=kPs3lQ3-iHw)
-  
-[![Watch the video](http://i3.ytimg.com/vi/eMqjIsb3VcA/hqdefault.jpg)](https://youtu.be/eMqjIsb3VcA)
+
+[![Watch the video](http://i3.ytimg.com/vi/5OxhMwPV1d0/hqdefault.jpg)](https://www.youtube.com/watch?v=5OxhMwPV1d0)
 
 [![Watch the video](http://i3.ytimg.com/vi/SNN4Wb0S-3g/hqdefault.jpg)](https://youtu.be/SNN4Wb0S-3g)
 
