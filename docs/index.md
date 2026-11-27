@@ -5,7 +5,7 @@ SELMAH is a high-order spectral element code originally developed as part of a P
 ## Features
 
 - **Solvers** 
-  - Semi-implicit Continuous Galerkin Spectral Element solver for Incompressible Navier-Stokes equations
+  - Semi-implicit Continuous Galerkin Spectral Element solver for <a id="incompressible-ns"></a>**Incompressible Navier-Stokes equations**
     - Conjugate Heat Transfer
   - Explicit Discontinuous Galerkin Spectral Element solver for Euler-equations
   - Explicit Discontinuous Galerkin Spectral Element solver for Maxwell-equations
@@ -32,7 +32,7 @@ SELMAH is a high-order spectral element code originally developed as part of a P
 
 ## Videos
 
-- **Incompressible solver**
+- **[Incompressible Navier-Stokes equations](#incompressible-ns)**
   
 [![Watch the video](http://i3.ytimg.com/vi/JB1vvxUFU9k/hqdefault.jpg)](https://www.youtube.com/watch?v=JB1vvxUFU9k)
 
